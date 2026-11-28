@@ -1,0 +1,12 @@
+/* Плавный скролл по якорям + уважение к prefers-reduced-motion */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; animation: none !important; }
+}
+
+/* Аккуратные тени для карточек на мобильных */
+img { max-width: 100%; display: block; }
